@@ -20,7 +20,7 @@
   <meta name="twitter:description" content="Projects | BlocPlay Studios">
   <meta name="twitter:image" content="https://blocplaystudios.github.io/png/png.png">
   <!-- start process -->
-    <title>Our Projects - BlocPlay Studios</title>
+    <title>Our Projects - BlocPlay™ Studios</title>
     <style>
         :root {
             --bg-main: #1e1f22;
@@ -315,9 +315,10 @@
             <p>Explore the projects and applications developed by the BlocPlay Studios team. Modern tools designed for the community.</p>
             
             <div class="filter-container">
-                <button class="filter-btn active" onclick="filterProjects('all')">Show all</button>
-                <button class="filter-btn" onclick="filterProjects('app')">Applications</button>
-                <button class="filter-btn" onclick="filterProjects('tool')">Tools & Docs</button>
+                <button class="filter-btn active" onclick="filterProjects('all', this)">Show all</button>
+                <button class="filter-btn" onclick="filterProjects('app', this)">Applications</button>
+                <button class="filter-btn" onclick="filterProjects('tool', this)">Tools & Docs</button>
+                <button class="filter-btn" onclick="filterProjects('collaboration', this)">Collaborations</button>
             </div>
         </section>
 
@@ -326,12 +327,12 @@
                 
                 <div class="project-card" data-category="app">
                     <div class="card-header">
-                        <img src="https://blocplay-beta.github.io/icon.png" alt="BlocPlay Logo" class="project-img" onerror="this.style.display='none';">
-                        <span class="status-badge status-beta">Beta</span>
+                        <img src="https://blocplay.pages.dev/img/icon.png" alt="BlocPlay Logo" class="project-img" onerror="this.style.display='none';">
+                        <span class="status-badge status-stable">Stable</span>
                     </div>
                     <h3>BlocPlay</h3>
-                    <p>Our central platform. A comprehensive, constantly evolving ecosystem interconnecting our future services and gaming modules.</p>
-                    <a href="https://blocplay-beta.github.io" target="_blank" class="project-link">Open →</a>
+                    <p>Our central platform. A global, constantly evolving ecosystem connecting our services and gaming modules.</p>
+                    <a href="https://blocplay-beta.github.io" target="_blank" rel="noopener noreferrer" class="project-link">Open →</a>
                 </div>
 
                 <div class="project-card" data-category="app">
@@ -341,37 +342,57 @@
                     </div>
                     <h3>BlocPlay Contact</h3>
                     <p>Fluid, encrypted instant messaging. Stay connected to your channels and loved ones in real-time on an intuitive, clean interface.</p>
-                    <a href="https://bp-contact.github.io" target="_blank" class="project-link">Open →</a>
+                    <a href="https://bp-contact.github.io" target="_blank" rel="noopener noreferrer" class="project-link">Open →</a>
+                </div>
+
+                <div class="project-card" data-category="collaboration">
+                    <div class="card-header">
+                        <img src="https://blocplay.pages.dev/img/Phoenix_Innovation_Group.png" alt="Phoenix Innovation Group Logo" class="project-img" onerror="this.style.display='none';">
+                        <span class="status-badge status-online">Online</span>
+                    </div>
+                    <h3>Phoenix Innovation Group</h3>
+                    <p>A project focused on recreating American digital tools without having to depend on American companies.</p>
+                    <a href="https://blocplay.pages.dev/collaboration/Phoenix_Innovation_Group" target="_blank" rel="noopener noreferrer" class="project-link">Open →</a>
                 </div>
 
                 <div class="project-card" data-category="tool">
                     <div class="card-header">
-                        <img src="https://bp-help.github.io/img/logo.png" alt="BP Help Logo" class="project-img" onerror="this.style.display='none';">
-                        <span class="status-badge status-online">Online</span>
+                        <img src="https://bp-help.github.io/img/logo.png" alt="BlocPlay Help Logo" class="project-img" onerror="this.style.display='none';">
+                        <span class="status-badge status-beta">Beta</span>
                     </div>
                     <h3>BlocPlay Help</h3>
-                    <p>The centralized wiki and guide for the ecosystem. Access comprehensive documentation, FAQs, and technical manuals for our apps.</p>
-                    <a href="https://bp-help.github.io" target="_blank" class="project-link">Open →</a>
+                    <p>The encyclopedia and central guide to the ecosystem. Find complete documentation, FAQs, and technical guides for our applications.</p>
+                    <a href="https://bp-help.github.io" target="_blank" rel="noopener noreferrer" class="project-link">Open →</a>
                 </div>
 
                 <div class="project-card" data-category="tool">
                     <div class="card-header">
                         <img src="https://bp-discord.github.io/logo.ico" alt="BlocPlay Discord Logo" class="project-img" onerror="this.style.display='none';">
-                        <span class="status-badge status-online">Online</span>
-                    </div>
-                    <h3>BlocPlay Discord</h3>
-                    <p>Join the heart of our community. Chat with members, track the live progress of our projects, and participate in our events.</p>
-                    <a href="https://bp-discord.github.io" target="_blank" class="project-link">Open →</a>
-                </div>
-
-                <div class="project-card" data-category="app">
-                    <div class="card-header">
-                        <img src="https://vibranet.codeberg.page/res/img/favicon.png" alt="VibraNet Logo" class="project-img" onerror="this.style.display='none';">
                         <span class="status-badge status-beta">Beta</span>
                     </div>
+                    <h3>BlocPlay Discord</h3>
+                    <p>Join the heart of our community. Chat with members, follow the progress of our projects in real time, and take part in our events.</p>
+                    <a href="https://bp-discord.github.io" target="_blank" rel="noopener noreferrer" class="project-link">Open →</a>
+                </div>
+
+                <div class="project-card" data-category="collaboration">
+                    <div class="card-header">
+                        <img src="https://blocplay.pages.dev/img/Apex_Community.png" alt="Apex Community Logo" class="project-img" onerror="this.style.display='none';">
+                        <span class="status-badge status-online">Online</span>
+                    </div>
+                    <h3>Apex Community</h3>
+                    <p>An active Discord community where you can meet members who may enjoy playing the same games as you.</p>
+                    <a href="https://blocplay.pages.dev/collaboration/Phoenix_Innovation_Group" target="_blank" rel="noopener noreferrer" class="project-link">Open →</a>
+                </div>
+
+                <div class="project-card" data-category="collaboration">
+                    <div class="card-header">
+                        <img src="https://vibranet.codeberg.page/res/img/favicon.png" alt="VibraNet Logo" class="project-img" onerror="this.style.display='none';">
+                        <span class="status-badge status-online">Online</span>
+                    </div>
                     <h3>VibraNet</h3>
-                    <p>Discover our new networking application. A vibrant platform designed to push the boundaries of communication and sharing.</p>
-                    <a href="https://vibranet.codeberg.page" target="_blank" class="project-link">Open →</a>
+                    <p>A community working towards independence from big tech companies (GAFAM).</p>
+                    <a href="https://blocplay.pages.dev/collaboration/VibraNet" target="_blank" rel="noopener noreferrer" class="project-link">Open →</a>
                 </div>
 
             </div>
@@ -381,10 +402,10 @@
     <footer id="contact">
         <div class="footer-content">
             <div class="footer-logo">
-                <strong>BlocPlay Studios</strong> © 2026
+                <strong>BlocPlay™ Studios</strong> | 2027
             </div>
             <div class="social-links">
-                <a href="https://discord.gg/TcK65JDaaC" target="_blank">Discord</a>
+                <a href="https://discord.gg/QfreSq3t7E" target="_blank">Discord</a>
                 <a href="https://youtube.com/@BlocPlayStudios" target="_blank">YouTube</a>
                 <a href="https://tiktok.com/@blocplaystudios" target="_blank">TikTok</a>
             </div>
@@ -395,20 +416,15 @@
     </footer>
 
     <script>
-        function filterProjects(category) {
-            // Manage active class on buttons
-            const buttons = document.querySelectorAll('.filter-btn');
-            buttons.forEach(btn => btn.classList.remove('active'));
-            event.target.classList.add('active');
+        function filterProjects(category, button) {
+            // Update the active filter button.
+            document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+            if (button) button.classList.add('active');
 
-            // Filter project cards
-            const cards = document.querySelectorAll('.project-card');
-            cards.forEach(card => {
-                if (category === 'all' || card.getAttribute('data-category') === category) {
-                    card.style.display = 'flex';
-                } else {
-                    card.style.display = 'none';
-                }
+            // Show only the projects matching the selected category.
+            document.querySelectorAll('.project-card').forEach(card => {
+                const matches = category === 'all' || card.dataset.category === category;
+                card.style.display = matches ? 'flex' : 'none';
             });
         }
     </script>
